@@ -2,6 +2,7 @@
 import { ref } from 'vue';
 
 const message = ref('');
+
 const emit = defineEmits(['send']);
 
 const sendMessage = () => {
